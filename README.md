@@ -23,6 +23,7 @@
 | [Музыка и звук](skills/reel-sound/SKILL.md) | Музыка, эффекты и сведение | [raw](https://raw.githubusercontent.com/kuznetsovmark1994/skills/main/skills/reel-sound/SKILL.md) |
 | [Выпуск ролика](skills/reel-publish/SKILL.md) | Обложка, название и пакет выпуска | [raw](https://raw.githubusercontent.com/kuznetsovmark1994/skills/main/skills/reel-publish/SKILL.md) |
 | [Формат презентаций Марка](skills/presentation-format/SKILL.md) | Смысловая структура: схемы, причины, от общего к частному, одна мысль на слайд, акценты и рассказ без повторов. Оформление задаётся отдельным скиллом. | [raw](https://raw.githubusercontent.com/kuznetsovmark1994/skills/main/skills/presentation-format/SKILL.md) |
+| [Бан не страшен](skills/ban-ne-strashen/SKILL.md) | Агент сам выносит твою работу с ИИ из аккаунта: память задач в Notion, инструкции в Git, своя машина в облаке. Сначала разговор: зачем, что вынести, как вести. | [raw](https://raw.githubusercontent.com/kuznetsovmark1994/skills/main/skills/ban-ne-strashen/SKILL.md) |
 
 | [Всё по полочкам](skills/vse-po-polochkam/SKILL.md) | База из своих заметок и конспектов, содержание со ссылками, проверка ответов и применение знаний. | [raw](https://raw.githubusercontent.com/kuznetsovmark1994/skills/main/skills/vse-po-polochkam/SKILL.md) |
 

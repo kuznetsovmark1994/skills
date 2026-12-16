@@ -169,6 +169,15 @@
       "skills": [
         "./skills/vse-po-polochkam"
       ]
+    },
+    {
+      "name": "ban-ne-strashen",
+      "description": "Бан не страшен: агент выносит память задач в Notion, скиллы в Git и рабочую среду на свою машину; сначала разговор — зачем, что вынести, как вести.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ban-ne-strashen"
+      ]
     }
   ]
 }
