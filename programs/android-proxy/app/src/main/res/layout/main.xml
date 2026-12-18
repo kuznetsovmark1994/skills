@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="28dp" android:paddingVertical="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:text="@string/app_name" android:textColor="@color/paper"
+            android:textSize="17sp" android:fontFamily="sans-serif-black" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:minHeight="460dp" android:orientation="vertical" android:gravity="center">
+            <FrameLayout android:layout_width="260dp" android:layout_height="260dp">
+                <View android:id="@+id/glow" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:background="@drawable/glow" android:visibility="invisible" />
+                <FrameLayout android:id="@+id/toggle" android:layout_width="184dp" android:layout_height="184dp"
+                    android:layout_gravity="center" android:clickable="true" android:focusable="true"
+                    android:contentDescription="@string/turn_on">
+                    <ImageView android:id="@+id/glyph" android:layout_width="76dp" android:layout_height="76dp"
+                        android:layout_gravity="center" android:src="@drawable/ic_power"
+                        android:importantForAccessibility="no" />
+                </FrameLayout>
+            </FrameLayout>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="18dp" android:gravity="center" android:text="@string/stopped"
+                android:textColor="@color/paper" android:textSize="26sp"
+                android:fontFamily="sans-serif-black" android:accessibilityLiveRegion="polite" />
+            <TextView android:id="@+id/via" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="center" android:textColor="@color/yellow"
+                android:textSize="15sp" android:fontFamily="sans-serif-medium" android:visibility="gone"
+                android:accessibilityLiveRegion="polite" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:gravity="center" android:text="@string/apps"
+                android:textColor="@color/muted" android:textSize="14sp" android:fontFamily="sans-serif-medium" />
+            <TextView android:id="@+id/journal" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="center" android:text="@string/journal_on"
+                android:textColor="@color/muted" android:textSize="12sp" android:fontFamily="sans-serif-medium" />
+            <TextView android:id="@+id/lockdown" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:gravity="center" android:text="@string/lockdown_warning"
+                android:textColor="@color/problem" android:textSize="14sp" android:fontFamily="sans-serif-medium"
+                android:visibility="gone" android:accessibilityLiveRegion="polite" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

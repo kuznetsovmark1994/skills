@@ -1,0 +1,12 @@
+[Unit]
+Description=TCP relay to the Xray exit server (optional second path)
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/xray-relay/relay.py
+Restart=always
+RestartSec=2
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

@@ -27,6 +27,15 @@
 
 | [Всё по полочкам](skills/vse-po-polochkam/SKILL.md) | База из своих заметок и конспектов, содержание со ссылками, проверка ответов и применение знаний. | [raw](https://raw.githubusercontent.com/kuznetsovmark1994/skills/main/skills/vse-po-polochkam/SKILL.md) |
 
+## Программы
+
+Исходники программ без личных настроек: агент сам поднимает сервер, собирает и проверяет. Подробности — [programs/](programs/README.md).
+
+| Программа | Что делает |
+| --- | --- |
+| [Brain Hub](programs/brain-hub/README.md) | Mac и Windows: прокси для выбранных приложений и запись звука дня с отправкой куда нужно. |
+| [Прокси для Android](programs/android-proxy/README.md) | Выборочный VPN: только выбранные приложения идут через свой сервер. |
+
 ## Материалы
 
 | Материал | О чём |

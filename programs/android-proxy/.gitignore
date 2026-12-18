@@ -1,0 +1,13 @@
+.gradle/
+local.properties
+app/libs/
+app/src/private/
+*.apk
+*.jks
+*.keystore
+build/
+app/build/
+__pycache__/
+*.aar
+*.idsig
+*.log

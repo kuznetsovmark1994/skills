@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.example.proxy'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'org.example.proxy'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'arm64-v8a', 'x86_64'
+            universalApk false
+        }
+    }
+    buildFeatures { buildConfig true }
+    sourceSets.main.assets.srcDir 'src/private/assets'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all { systemProperty 'proxy.screenshots', (project.findProperty('screenshots') ?: '') }
+    }
+}
+
+dependencies {
+    implementation files('libs/libv2ray.aar')
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250517'
+    testImplementation 'org.robolectric:robolectric:4.16'
+}
+
+tasks.matching { it.name == 'preReleaseBuild' }.configureEach {
+    doFirst {
+        if (!file('libs/libv2ray.aar').isFile()) {
+            throw new GradleException('Download the Xray core with prepare.py (app/libs/libv2ray.aar) before a release build.')
+        }
+        if (!file('src/private/assets/client.json').isFile() && !file('src/private/assets/servers.json').isFile()) {
+            throw new GradleException('Put client.json (prepare.py) or servers.json (see servers.example.json) into src/private/assets.')
+        }
+        // diag.json (collector url and token) is optional: without it the journal stays on the phone.
+    }
+}

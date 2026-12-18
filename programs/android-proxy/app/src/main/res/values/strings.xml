@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Selective Proxy</string>
+    <string name="stopped">Выключено</string>
+    <string name="starting">Подключаю…</string>
+    <string name="running">Включено</string>
+    <string name="waiting">Жду интернет</string>
+    <string name="failed">Нет связи. Пробую снова</string>
+    <!-- Shown under the button. Keep in sync with ProxyVpnService.APPS (the example list of proxied apps). -->
+    <string name="apps">YouTube · Telegram · Instagram · ChatGPT</string>
+    <string name="turn_on">Включить</string>
+    <string name="turn_off">Выключить</string>
+    <string name="system_control">Управлять подключением</string>
+    <string name="notification_channel">Фоновое подключение</string>
+    <string name="lockdown_warning">Выключи «Блокировать соединения без VPN» в настройках VPN телефона. С ней остальные приложения и Android Auto остаются без интернета.</string>
+    <string name="journal_channel">Журнал проверки</string>
+    <string name="journal_title">Журнал проверки включён</string>
+    <string name="journal_on">Журнал включён</string>
+    <string name="journal_sent">Журнал отправлен в %1$s</string>
+    <string name="journal_waiting">Журнал ждёт связи с сервером</string>
+    <string name="via">через %1$s</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadContent</key>
+			<dict>
+				<key>com.google.Chrome</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>DnsOverHttpsMode</key>
+								<string>off</string>
+								<key>ProxySettings</key>
+								<dict>
+									<key>ProxyBypassList</key>
+									<string>&lt;-loopback&gt;</string>
+									<key>ProxyMode</key>
+									<string>fixed_servers</string>
+									<key>ProxyServer</key>
+									<string>http://127.0.0.1:18081</string>
+								</dict>
+								<key>QuicAllowed</key>
+								<false/>
+								<key>WebRtcIPHandling</key>
+								<string>disable_non_proxied_udp</string>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>Google Chrome through Brain Hub</string>
+			<key>PayloadIdentifier</key>
+			<string>org.example.brainhub.chrome-proxy.preferences</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>05DC36AC-E678-4621-9AC1-AF378D41E9B9</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>Brain Hub — Chrome через прокси</string>
+	<key>PayloadIdentifier</key>
+	<string>org.example.brainhub.chrome-proxy</string>
+	<key>PayloadScope</key>
+	<string>User</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>084A888C-24DB-46D6-9319-20A29EA59252</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

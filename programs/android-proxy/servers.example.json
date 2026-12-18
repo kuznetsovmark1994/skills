@@ -1,0 +1,73 @@
+[
+  {
+    "tag": "de",
+    "label": "Germany",
+    "remote": "203.0.113.10:443",
+    "transport": "tcp",
+    "outbound": {
+      "protocol": "vless",
+      "settings": {"vnext": [{"address": "203.0.113.10", "port": 443, "users": [
+        {"id": "00000000-0000-0000-0000-000000000000", "encryption": "none", "flow": "xtls-rprx-vision"}]}]},
+      "streamSettings": {"network": "raw", "security": "reality", "realitySettings": {
+        "serverName": "www.example.com", "fingerprint": "chrome",
+        "publicKey": "REPLACE_WITH_REALITY_PUBLIC_KEY", "shortId": "0123456789abcdef", "spiderX": "/"}}
+    }
+  },
+  {
+    "tag": "de_lte",
+    "label": "Germany via domestic entry",
+    "remote": "203.0.113.20:443",
+    "transport": "tcp",
+    "lte": 1,
+    "outbound": {
+      "protocol": "vless",
+      "settings": {"vnext": [{"address": "203.0.113.20", "port": 443, "users": [
+        {"id": "00000000-0000-0000-0000-000000000000", "encryption": "none", "flow": "xtls-rprx-vision"}]}]},
+      "streamSettings": {"network": "raw", "security": "reality", "realitySettings": {
+        "serverName": "cdn.example.net", "fingerprint": "chrome",
+        "publicKey": "REPLACE_WITH_REALITY_PUBLIC_KEY", "shortId": "0123456789abcdef", "spiderX": "/"}}
+    }
+  },
+  {
+    "tag": "de_udp",
+    "label": "Germany UDP",
+    "remote": "203.0.113.11:27020",
+    "transport": "udp",
+    "outbound": {
+      "protocol": "hysteria",
+      "settings": {"address": "203.0.113.11", "port": 27020, "version": 2},
+      "streamSettings": {"network": "hysteria", "hysteriaSettings": {"version": 2, "auth": "REPLACE_WITH_PASSWORD"},
+        "security": "tls", "tlsSettings": {"serverName": "hy.example.com", "alpn": ["h3"]}}
+    }
+  },
+  {
+    "tag": "own",
+    "label": "Own server",
+    "remote": "203.0.113.30:443",
+    "transport": "tcp",
+    "fallback": true,
+    "outbound": {
+      "protocol": "vless",
+      "settings": {"vnext": [{"address": "203.0.113.30", "port": 443, "users": [
+        {"id": "00000000-0000-0000-0000-000000000000", "encryption": "none", "flow": "xtls-rprx-vision"}]}]},
+      "streamSettings": {"network": "raw", "security": "reality", "realitySettings": {
+        "serverName": "www.example.com", "fingerprint": "chrome",
+        "publicKey": "REPLACE_WITH_REALITY_PUBLIC_KEY", "shortId": "0123456789abcdef", "spiderX": "/"}}
+    }
+  },
+  {
+    "tag": "own_udp",
+    "label": "Own server mKCP",
+    "remote": "203.0.113.31:443",
+    "transport": "udp",
+    "fallback": true,
+    "outbound": {
+      "protocol": "vless",
+      "settings": {"vnext": [{"address": "203.0.113.31", "port": 443, "users": [
+        {"id": "00000000-0000-0000-0000-000000000000", "encryption": "none", "flow": ""}]}]},
+      "streamSettings": {"network": "kcp", "security": "none", "kcpSettings": {
+        "mtu": 1350, "tti": 50, "uplinkCapacity": 5, "downlinkCapacity": 20, "congestion": true,
+        "readBufferSize": 2, "writeBufferSize": 2}}
+    }
+  }
+]

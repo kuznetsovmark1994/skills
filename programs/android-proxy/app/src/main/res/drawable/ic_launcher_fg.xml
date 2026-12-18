@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Power glyph inside the adaptive-icon safe zone (same shape as ic_power). -->
+    <group android:scaleX="1.6" android:scaleY="1.6" android:translateX="34.8" android:translateY="34.8">
+        <path android:pathData="M12,3.5 L12,11.5 M17.3,6.7 A7.5,7.5 0 1,1 6.7,6.7" android:fillColor="#00000000"
+            android:strokeColor="#FFD60A" android:strokeWidth="2.4" android:strokeLineCap="round" />
+    </group>
+</vector>
